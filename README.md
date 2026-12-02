@@ -1,2 +1,14 @@
 # retail-analytics-project
 End-to-end retail data analytics project analyzing sales, profitability, return patterns, and discounting strategies using SQL (SQLite) and Tableau
+This end-to-end retail data analytics project examines ~10,000 Superstore orders to uncover key profitability drivers, discounting impacts, and regional return patterns. Using SQL (SQLite) for data analysis and Tableau for interactive visualization, the project delivers actionable recommendations to reduce product losses and address high return rates.
+[View Interactive Tableau Dashboard](https://public.tableau.com/app/profile/anshul.joshi2603/viz/SuperstoreRetailAnalytics_17961606117710/Dashboard1)
+Retail Analytics Project: Manager Briefing
+1. Sales & Profit Finding
+The Sales & Profit analysis identifies Tables as a major profitability concern. Despite generating $208,020.18 in total sales, Tables produced a net loss of $17,753.21, making it the largest source of losses among all sub-categories. The Tableau dashboard reinforces this finding, showing Tables as the only sub-category with a notably large negative profit bar. This indicates that strong sales revenue does not necessarily translate into profitability.
+2. Returns Finding
+The Returns analysis reveals that the West region accounts for 490 of the 800 total returns (61.25%), making it the region with the greatest concentration of returns. More specifically, Office Supplies purchases from Consumer customers in the West generated the highest individual return count, with 158 returns. The Tableau dashboard visually highlights this concentration, suggesting that management should investigate potential product, fulfillment, or customer satisfaction issues in this region.
+3. Discounts Finding
+The Discounts analysis highlights a potential relationship between high discount rates and unprofitable sub-categories. Tables have an average discount of 25.81% and an average profit of -$54.46, while Bookcases have an average discount of 21.53% and an average profit of -$15.66. Supplies also generates a net loss of $6.10. These results suggest that discounting may be contributing to profitability challenges in certain sub-categories, particularly Tables and Bookcases.
+4. Recommendation
+Store management should implement targeted discount controls and investigate return patterns to improve overall profitability. Specifically, managers should review and potentially cap discounts on consistently unprofitable sub-categories, particularly Tables and Bookcases, while requiring additional approval for unusually large discounts. Additionally, management should audit return reasons for Office Supplies purchases in the West region, with particular attention to Consumer customers. Monitoring these areas regularly would help reduce unnecessary losses, identify operational problems, and improve the store's overall financial performance.
+
